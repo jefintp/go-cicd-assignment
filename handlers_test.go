@@ -14,7 +14,7 @@ func TestHealthEndpoint(t *testing.T) {
 
 	healthHandler(recorder, req)
 
-	if recorder.Code != http.Status201Created {
+	if recorder.Code != http.StatusOK {
 		t.Errorf("Expected status 201, got %d", recorder.Code)
 	}
 }
